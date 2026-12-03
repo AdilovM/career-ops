@@ -363,3 +363,25 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://job-boards.greenhouse.io/customerio/jobs/7652468 | Customer.io | Technical Support Engineer (Americas Remote)
+- [ ] https://job-boards.greenhouse.io/escribe/jobs/5738839004 | Escribe | Customer Support Specialist II
+- [ ] https://job-boards.greenhouse.io/sourcegraph91/jobs/5823076004 | Sourcegraph | Support Engineer (US East)
+- [ ] https://job-boards.greenhouse.io/remotewoman/jobs/7973194002 | Remote Woman | Cloud Support Engineer
+- [ ] https://job-boards.greenhouse.io/bpcs/jobs/8006811 | Blueprint Technologies | Support Engineer - Escalation Management
+- [ ] https://jobs.lever.co/jobgether/bb027aea-0eca-4c14-9ec0-b995ccdfba6b | Jobgether | Technical Support Engineer (L2/L3)
+- [ ] https://jobs.lever.co/jobgether/9297a189-183a-4bbc-8ed4-e1690657aa45 | Jobgether | Technical Support Engineer 2
+- [ ] https://jobs.lever.co/jobgether/20856fee-6095-404b-8d0e-76144841968c | Jobgether | Technical Support Engineer
+- [ ] https://jobs.lever.co/jobgether/766b511d-7b50-4da3-bc2b-e4c615a488a0 | Jobgether | Senior Technical Support Specialist
+- [ ] https://jobs.lever.co/jobgether/8d3ba97a-dd3e-41cf-b584-24d2f142bffd | Jobgether | Enterprise Support Engineer
+- [ ] https://boards.greenhouse.io/sourcegraph91/jobs/5498640004 | Sourcegraph | Implementation Engineer [IC3]
+- [ ] https://job-boards.greenhouse.io/roadie/jobs/7957533002 | Roadie | Customer Implementations Specialist
+- [ ] https://jobs.ashbyhq.com/leandata/03fa3346-720b-4671-9c5f-32b7e36ac753 | LeanData | Technical Support Specialist
+- [ ] https://jobs.ashbyhq.com/adaptive/700d7e7e-2f19-4572-8eb5-c6c7ab0c6558 | Adaptive | Technical Support Specialist
+- [ ] https://jobs.lever.co/trueml/348bcc54-e965-4dae-bfd3-46053ca29e18 | TrueML | Technical Support Engineer I
+- [ ] https://jobs.lever.co/controlup/393c0eac-2c87-4041-af82-f11f44f5db4e | ControlUp | Escalation Engineer
+- [ ] https://apply.workable.com/supportyourapp/j/24F45F2AE2/ | SupportYourApp | Technical Support Engineer
+- [ ] https://job-boards.greenhouse.io/minio/jobs/4472016008 | MinIO | Customer Engineer (Remote)
+- [ ] https://jobs.ashbyhq.com/rockbot/14c7ec18-fecc-4354-8e04-a3aa73e6911f | Rockbot | Tier 2 Technical Support Specialist
+- [ ] https://jobs.ashbyhq.com/singular/774247a6-4746-45c5-b280-9503ec3f5e58 | Singular | Senior Solutions Engineer
+- [ ] https://jobs.ashbyhq.com/cytora.com/cb594b72-5f15-4737-b92c-b9af0e03816b | Cytora | Solutions and Implementation Engineer
+- [ ] https://jobs.ashbyhq.com/radai/f7f6c747-99a8-4867-9849-1a727da5ce51 | Rad AI | Senior Technical Support Engineer (Overnight PST)
