@@ -363,3 +363,34 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://jobs.ashbyhq.com/blackpoint%20cyber/e39fb306-51ca-4a7a-af05-a2d912f96d10 | Blackpoint Cyber | Support Engineer III
+- [ ] https://jobs.ashbyhq.com/iterable/2f0b36a5-b3a6-42d2-a5b5-dc11d76fb0c7 | Iterable | Senior Technical Support Specialist
+- [ ] https://jobs.ashbyhq.com/adaptive/700d7e7e-2f19-4572-8eb5-c6c7ab0c6558 | Adaptive | Technical Support Specialist
+- [ ] https://jobs.ashbyhq.com/nooks/8625ce5c-b3ee-4cbf-ae38-a9def512114a | Nooks | Technical Support Engineer
+- [ ] https://jobs.ashbyhq.com/ditto/f0ec0620-9d5e-4cfe-9d32-eb64325ee475 | Ditto | Technical Support Engineer
+- [ ] https://jobs.ashbyhq.com/clickup/7dd8ee42-c5cb-4569-8f91-f488cf9d404c | ClickUp | Escalations Engineer
+- [ ] https://jobs.ashbyhq.com/rockbot/14c7ec18-fecc-4354-8e04-a3aa73e6911f | Rockbot | Tier 2 Technical Support Specialist
+- [ ] https://jobs.ashbyhq.com/fireworks/d6540b5f-fe22-4b7a-bf18-48fb2212cd4b | Fireworks | IT Support Engineer
+- [ ] https://job-boards.greenhouse.io/talkdesk2/jobs/8103304 | Talkdesk | Technical Support Engineer - Platform Support
+- [ ] https://job-boards.greenhouse.io/talkdesk2/jobs/8159422 | Talkdesk | Technical Support Engineer - Porting Team
+- [ ] https://job-boards.greenhouse.io/bpcs/jobs/8006811 | Blueprint Technologies | Support Engineer - Escalation Management
+- [ ] https://job-boards.greenhouse.io/spotme/jobs/7927352003 | SpotMe | Technical Support Engineer
+- [ ] https://boards.greenhouse.io/narvar/jobs/3531626 | Narvar | Technical Support Engineer
+- [ ] https://boards.greenhouse.io/wizinc/jobs/4683509006 | Wiz | Solutions Support Engineer
+- [ ] https://job-boards.greenhouse.io/harborglobal/jobs/5216665007 | Harbor | Consultant Implementation Engineer
+- [ ] https://boards.greenhouse.io/bitwarden/jobs/7867093003 | Bitwarden | Implementation Engineer - Customer Support
+- [ ] https://job-boards.greenhouse.io/shiphawk/jobs/8266112 | ShipHawk | WMS Implementation Engineer
+- [ ] https://job-boards.greenhouse.io/smarterdx/jobs/5141607007 | SmarterDx | Senior Integration Engineer
+- [ ] https://jobs.lever.co/trueml/348bcc54-e965-4dae-bfd3-46053ca29e18 | TrueML | Technical Support Engineer I
+- [ ] https://jobs.lever.co/kinsta/4ccea588-b12d-4fa5-9b14-9f72f4d48691 | Kinsta | Support Engineer
+- [ ] https://jobs.lever.co/bluecatnetworks/a975db27-ff4e-4bf7-adcb-529eff44cb9a | BlueCat Networks | Technical Support Engineer
+- [ ] https://jobs.lever.co/jobgether/0a96a0dd-8e1e-4403-bfe5-72c97096b057 | Jobgether | Technical Support Engineer
+- [ ] https://jobs.lever.co/trueml/0050bdb6-9a6a-426c-b5e1-84901a9d2488 | TrueML | Technical Support Engineer II
+- [ ] https://jobs.lever.co/firstup/885a041b-6ce0-446c-bf5f-6d136bd54be5 | Firstup | Technical Support Engineer
+- [ ] https://wellfound.com/jobs/4797218-technical-support-engineer | Tango | Technical Support Engineer
+- [ ] https://apply.workable.com/trinetix/j/F0362DAAD6 | Trinetix | Technical Support Specialist L2
+- [ ] https://apply.workable.com/hireframe/j/44E2904D52 | Hireframe | Technical Support Specialist
+- [ ] https://apply.workable.com/laravel/j/AF8A58873E | Laravel | Technical Support Engineer
+- [ ] https://apply.workable.com/visiblethread/j/BA5FD1893D | VisibleThread | Technical Support Engineer
+- [ ] https://apply.workable.com/remote-va/j/875ED61BE3 | Remote VA | IT Support Specialist - Night Shift
+- [ ] https://apply.workable.com/pavago/j/DE4ACB0E35/ | Pavago | Technical Support Specialist
