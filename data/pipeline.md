@@ -363,3 +363,22 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://job-boards.greenhouse.io/appspace/jobs/5763728004 | Appspace | Technical Support Engineer
+- [ ] https://job-boards.greenhouse.io/trufflesecurity/jobs/4499979005 | Truffle Security | Technical Support Engineer
+- [ ] https://job-boards.greenhouse.io/semgrep/jobs/4964623007 | Semgrep | Senior Technical Support Engineer
+- [ ] https://job-boards.greenhouse.io/sourcegraph91/jobs/5823076004 | Sourcegraph | Support Engineer - US East [IC2]
+- [ ] https://boards.greenhouse.io/sourcegraph91/jobs/5498640004 | Sourcegraph | Implementation Engineer [IC3]
+- [ ] https://boards.greenhouse.io/minio/jobs/4472016008 | MinIO | Customer Engineer
+- [ ] https://boards.greenhouse.io/logicgate/jobs/4283407005 | LogicGate | Solutions Engineer
+- [ ] https://jobs.lever.co/verifiable/76aa8efa-7174-4776-b36d-1a0cb570bde5 | Verifiable | Implementation Engineer
+- [ ] https://jobs.lever.co/jobgether/766b511d-7b50-4da3-bc2b-e4c615a488a0 | Jobgether | Senior Technical Support Specialist
+- [ ] https://jobs.lever.co/jobgether/bb027aea-0eca-4c14-9ec0-b995ccdfba6b | Jobgether | Technical Support Engineer (L2/ L3)
+- [ ] https://jobs.lever.co/jobgether/9297a189-183a-4bbc-8ed4-e1690657aa45 | Jobgether | Technical Support Engineer 2
+- [ ] https://jobs.lever.co/jobgether/8d3ba97a-dd3e-41cf-b584-24d2f142bffd | Jobgether | Enterprise Support Engineer
+- [ ] https://jobs.lever.co/jobgether/8f28ff9e-d4e6-4f96-8415-4810d83c02e0 | Jobgether | Senior Cloud Support Engineer
+- [ ] https://jobs.lever.co/jobgether/4dd718d4-a9af-4b7a-89e2-71ca745cfa1b | Jobgether | Customer Escalation Manager
+- [ ] https://wellfound.com/jobs/5269166-technical-support-engineer-emea | Ashby | Technical Support Engineer, EMEA
+- [ ] https://wellfound.com/jobs/3835271-product-support-engineer-emea | Ashby | Product Support Engineer, EMEA
+- [ ] https://jobs.workable.com/jobs/3b729fb4-ef78-4647-8fc0-af99a9385951 | SupportYourApp | (Fluent English) Technical Support Consultant (remote)
+- [ ] https://www.hcltech.com/careers/guatemala/job-openings/remote-escalations-support-engineer-1 | HCLTech | Remote Escalations Support Engineer
+- [ ] https://www.getonbrd.com/jobs/technical-support/senior-technical-support-specialist-worksuite-inc-remote | Worksuite | Senior Technical Support Specialist
