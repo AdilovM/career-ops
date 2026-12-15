@@ -1,4 +1,4 @@
-url	first_seen	portal	title	company	status
+url	first_seen	portal	title	company	status	fit
 https://boards.greenhouse.io/datadog/jobs/7477573	2026-04-28	greenhouse	Technical Support Engineer 2	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/7114602	2026-04-28	greenhouse	Technical Support Engineer 1	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/6882229	2026-04-28	greenhouse	Technical Support Engineer 1-2	Datadog	added
@@ -1336,3 +1336,32 @@ https://apply.workable.com/codeforce-362/j/5975A46E40/	2026-08-10	workable	Techn
 https://apply.workable.com/360dialog-gmbh/j/7CD0007C06/	2026-08-10	workable	Technical Support Specialist - EMEA	360dialog GmbH	skipped_dup
 https://apply.workable.com/pacific-health-group/j/E4348B5900	2026-08-10	workable	Level 2 IT Help Desk Technician	Pacific Health Group	skipped_dup
 https://apply.workable.com/orderdesk/j/683D77D121/	2026-08-10	workable	Technical Support Specialist - Order Desk	Order Desk	skipped_dup
+https://job-boards.greenhouse.io/greenhouse/jobs/7926000	2026-12-15	websearch	Technical Support Specialist	Greenhouse	skipped_dup	
+https://job-boards.greenhouse.io/paperlessparts/jobs/4527251005	2026-12-15	websearch	Implementation Engineer	Paperless Parts	skipped_dup	
+https://jobs.lever.co/Eve/8ee47c51-3480-4af6-8ab7-d8f22b7922e2/apply	2026-12-15	websearch	Technical Support Engineer	Eve	skipped_dup	
+https://jobs.lever.co/jobgether/3361ec04-a220-46b3-b7bd-d9770769db36	2026-12-15	websearch	Lead Technical Support Engineer	Jobgether	skipped_dup	
+https://www.remoterocketship.com/company/greenhouse-software/jobs/implementation-manager-united-states-remote/	2026-12-15	websearch	Implementation Manager	Greenhouse	skipped_title	
+https://www.virtualvocations.com/job/junior-technical-support-specialist-3168693-i.html	2026-12-15	websearch	Junior Technical Support Specialist	(unknown, Virtual Vocations)	skipped_title	
+https://dynamitejobs.com/company/ashby/remote-job/technical-support-engineer-emea	2026-12-15	websearch	Technical Support Engineer - EMEA	Ashby	skipped_location	
+https://wellfound.com/jobs/5269166-technical-support-engineer-emea	2026-12-15	websearch	Technical Support Engineer - EMEA	Ashby	skipped_location	
+https://4dayweek.io/job/technical-support-engineer-emea-at-ashby-4e817d42	2026-12-15	websearch	Technical Support Engineer - EMEA	Ashby	skipped_location	
+https://dynamitejobs.com/company/ashby/remote-job/technical-support-engineer-apac	2026-12-15	websearch	Technical Support Engineer - APAC	Ashby	skipped_location	
+https://dynamitejobs.com/company/ashby/remote-job/product-support-engineer-emea	2026-12-15	websearch	Product Support Engineer - EMEA	Ashby	skipped_location	
+https://wellfound.com/jobs/3835271-product-support-engineer-emea	2026-12-15	websearch	Product Support Engineer - EMEA	Ashby	skipped_location	
+https://remotejobs.org/remote-jobs/product-support-engineer-emea-ashby	2026-12-15	websearch	Product Support Engineer - EMEA	Ashby	skipped_location	
+https://4dayweek.io/job/product-support-engineer-emea-at-ashby-94db44bd	2026-12-15	websearch	Product Support Engineer - EMEA	Ashby	skipped_location	
+https://jobs.blackbird.vc/companies/ashby/jobs/52729677-product-support-specialist-emea	2026-12-15	websearch	Product Support Specialist - EMEA	Ashby	skipped_location	
+https://jobs.blackbird.vc/companies/ashby/jobs/37975840-product-support-specialist-emea	2026-12-15	websearch	Product Support Specialist - EMEA	Ashby	skipped_location	
+https://careers.atomico.com/companies/ashby/jobs/76201492-product-support-specialist-emea	2026-12-15	websearch	Product Support Specialist - EMEA	Ashby	skipped_location	
+https://careers.atomico.com/companies/ashby/jobs/76201517-product-support-specialist-emea	2026-12-15	websearch	Product Support Specialist - EMEA	Ashby	skipped_location	
+https://wellfound.com/jobs/3041289-product-support-specialist-emea	2026-12-15	websearch	Product Support Specialist - EMEA	Ashby	skipped_location	
+https://jobs.blackbird.vc/companies/ashby/jobs/39407013-product-support-specialist-latam	2026-12-15	websearch	Product Support Specialist - LATAM	Ashby	skipped_location	
+https://remoteleaf.com/company/lever-14/support-engineer-apj-australia/	2026-12-15	websearch	Support Engineer (APJ)	(unknown, via Remoteleaf)	skipped_location	
+https://remoteleaf.com/company/workable/technical-support-philippines/	2026-12-15	websearch	Technical Support (Philippines)	Workable	skipped_location	
+https://www.hcltech.com/careers/guatemala/job-openings/remote-escalations-support-engineer-1	2026-12-15	websearch	Remote Escalations Support Engineer (Guatemala)	HCLTech	skipped_location	
+https://jobs.lever.co/jobgether/bb027aea-0eca-4c14-9ec0-b995ccdfba6b/apply	2026-12-15	websearch	Technical Support Engineer (L2/ L3) - India (unverified)	Jobgether	skipped_location	
+https://jobs.blackbird.vc/companies/ashby/jobs/51835668-support-engineering-manager-americas	2026-12-15	websearch	Support Engineering Manager - Americas	Ashby	skipped_fit	0
+https://www.remotefront.com/remote-jobs/ashby-support-engineering-manager-americas-eh3ii	2026-12-15	websearch	Support Engineering Manager - Americas	Ashby	skipped_fit	0
+https://4dayweek.io/job/director-of-support-engineering-amer-at-ashby-5812103b	2026-12-15	websearch	Director of Support Engineering - AMER	Ashby	skipped_fit	0
+https://www.builtinsf.com/job/operations/technical-support-manager/7217	2026-12-15	websearch	Technical Support Manager	(unknown, via Built In SF)	skipped_fit	0
+https://jobs.lever.co/jobgether/4dd718d4-a9af-4b7a-89e2-71ca745cfa1b/apply	2026-12-15	websearch	Customer Escalation Manager	Jobgether	skipped_fit	0
