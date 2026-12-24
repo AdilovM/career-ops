@@ -363,3 +363,4 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://remotive.com/remote/jobs/all-others/escalations-engineer-5705636 | HungerRush | Escalations Engineer | pay unknown | fit 81 | Remote US escalations role built on SQL forensics for a restaurant POS/payments SaaS; asks 4+ yrs support/escalations | unverified (posting page not reachable - confirm open, California eligibility, pay)
