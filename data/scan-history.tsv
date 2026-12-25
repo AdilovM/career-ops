@@ -1,4 +1,4 @@
-url	first_seen	portal	title	company	status
+url	first_seen	portal	title	company	status	fit_score
 https://boards.greenhouse.io/datadog/jobs/7477573	2026-04-28	greenhouse	Technical Support Engineer 2	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/7114602	2026-04-28	greenhouse	Technical Support Engineer 1	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/6882229	2026-04-28	greenhouse	Technical Support Engineer 1-2	Datadog	added
@@ -1336,3 +1336,12 @@ https://apply.workable.com/codeforce-362/j/5975A46E40/	2026-08-10	workable	Techn
 https://apply.workable.com/360dialog-gmbh/j/7CD0007C06/	2026-08-10	workable	Technical Support Specialist - EMEA	360dialog GmbH	skipped_dup
 https://apply.workable.com/pacific-health-group/j/E4348B5900	2026-08-10	workable	Level 2 IT Help Desk Technician	Pacific Health Group	skipped_dup
 https://apply.workable.com/orderdesk/j/683D77D121/	2026-08-10	workable	Technical Support Specialist - Order Desk	Order Desk	skipped_dup
+https://job-boards.greenhouse.io/greenhouse/jobs/7926000	2026-12-25	websearch	Technical Support Specialist	Greenhouse Software	skipped_dup	
+https://job-boards.greenhouse.io/paperlessparts/jobs/4527251005	2026-12-25	websearch	Integration Engineer	Paperless Parts	skipped_dup	
+https://jobs.lever.co/Eve/8ee47c51-3480-4af6-8ab7-d8f22b7922e2/apply	2026-12-25	websearch	Technical Support Engineer	Eve	skipped_dup	
+https://jobs.lever.co/jobgether/3361ec04-a220-46b3-b7bd-d9770769db36	2026-12-25	websearch	Lead Technical Support Engineer	Jobgether	skipped_dup	
+https://www.virtualvocations.com/job/junior-technical-support-specialist-3168693-i.html	2026-12-25	websearch	Junior Technical Support Specialist	Virtual Vocations listing	skipped_title	
+https://wellfound.com/jobs/5269166-technical-support-engineer-emea	2026-12-25	websearch	Technical Support Engineer, EMEA (unverified)	Ashby	skipped_location	
+https://wellfound.com/jobs/3835271-product-support-engineer-emea	2026-12-25	websearch	Product Support Engineer, EMEA (unverified)	Ashby	skipped_location	
+https://jobs.lever.co/jobgether/bb027aea-0eca-4c14-9ec0-b995ccdfba6b/apply	2026-12-25	websearch	Technical Support Engineer (L2/L3), India (unverified)	Jobgether	skipped_location	
+https://www.hcltech.com/careers/guatemala/job-openings/remote-escalations-support-engineer-1	2026-12-25	websearch	Remote Escalations Support Engineer, Guatemala (unverified)	HCLTech	skipped_location	
