@@ -1,4 +1,4 @@
-url	first_seen	portal	title	company	status
+url	first_seen	portal	title	company	status	fit	notes
 https://boards.greenhouse.io/datadog/jobs/7477573	2026-04-28	greenhouse	Technical Support Engineer 2	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/7114602	2026-04-28	greenhouse	Technical Support Engineer 1	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/6882229	2026-04-28	greenhouse	Technical Support Engineer 1-2	Datadog	added
@@ -1336,3 +1336,59 @@ https://apply.workable.com/codeforce-362/j/5975A46E40/	2026-08-10	workable	Techn
 https://apply.workable.com/360dialog-gmbh/j/7CD0007C06/	2026-08-10	workable	Technical Support Specialist - EMEA	360dialog GmbH	skipped_dup
 https://apply.workable.com/pacific-health-group/j/E4348B5900	2026-08-10	workable	Level 2 IT Help Desk Technician	Pacific Health Group	skipped_dup
 https://apply.workable.com/orderdesk/j/683D77D121/	2026-08-10	workable	Technical Support Specialist - Order Desk	Order Desk	skipped_dup
+https://job-boards.greenhouse.io/greenhouse/jobs/7926000	2026-12-25	greenhouse_search	Technical Support Specialist	Greenhouse	skipped_dup
+https://job-boards.greenhouse.io/paperlessparts/jobs/4527251005	2026-12-25	greenhouse_search	(unknown title)	Paperless Parts	skipped_dup
+https://jobs.lever.co/Eve/8ee47c51-3480-4af6-8ab7-d8f22b7922e2	2026-12-25	lever_search	Technical Support Engineer	Eve	skipped_dup
+https://jobs.lever.co/jobgether/3361ec04-a220-46b3-b7bd-d9770769db36	2026-12-25	lever_search	Lead Technical Support Engineer	Jobgether	skipped_dup
+https://job-boards.greenhouse.io/greenhouse/jobs/7763582	2026-12-25	greenhouse_search	(unknown title)	Greenhouse	skipped_title		unverified
+https://job-boards.greenhouse.io/greenhouse/jobs/7759667	2026-12-25	greenhouse_search	(unknown title)	Greenhouse	skipped_title		unverified
+https://job-boards.greenhouse.io/greenhouse/jobs/6850215	2026-12-25	greenhouse_search	(unknown title)	Greenhouse	skipped_title		unverified
+https://boards.greenhouse.io/protonai/jobs/5063748004	2026-12-25	greenhouse_search	Integrations Engineer	Proton AI	skipped_title		unverified
+https://job-boards.greenhouse.io/protonai/jobs/5407927004	2026-12-25	greenhouse_search	(unknown title)	Proton AI	skipped_title		unverified
+https://job-boards.greenhouse.io/thanx/jobs/6517371003	2026-12-25	greenhouse_search	(unknown title)	Thanx	skipped_title		unverified
+https://job-boards.greenhouse.io/roadie/jobs/7957533002	2026-12-25	greenhouse_search	Customer Implementations Specialist	Roadie	skipped_title		unverified
+https://job-boards.greenhouse.io/reach/jobs/7958468002	2026-12-25	greenhouse_search	(unknown title)	Reach	skipped_title		unverified
+https://jobs.lever.co/leverdemo/e78b466f-62c4-416f-914f-2ce7aefffa5f	2026-12-25	lever_search	Technical Support Representative	Lever Demo	skipped_closed		unverified; demo board
+https://jobs.lever.co/jobgether/bb027aea-0eca-4c14-9ec0-b995ccdfba6b	2026-12-25	lever_search	Technical Support Engineer (L2/ L3)	Jobgether	skipped_location		unverified; India
+https://wellfound.com/jobs/5269166-technical-support-engineer-emea	2026-12-25	wellfound_search	Technical Support Engineer - EMEA	Ashby	skipped_location		unverified
+https://wellfound.com/jobs/3835271-product-support-engineer-emea	2026-12-25	wellfound_search	Product Support Engineer - EMEA	Ashby	skipped_location		unverified
+https://www.hcltech.com/careers/guatemala/job-openings/remote-escalations-support-engineer-1	2026-12-25	general	Remote Escalations Support Engineer	HCLTech	skipped_location		unverified; Guatemala
+https://www.tealhq.com/job/escalations-engineer_7ea1a7fe46058186813b8772c33760334cbe8	2026-12-25	general	Escalations Engineer	ClickUp	skipped_fit	70	unverified; $90K-$115K; PT hours; some listings closed
+https://job-boards.greenhouse.io/customerio/jobs/7652468	2026-12-25	greenhouse_search	Technical Support Engineer	Customer.io	skipped_fit	69	unverified; ~$70K
+https://job-boards.greenhouse.io/customerio/jobs/6838797	2026-12-25	greenhouse_search	Technical Support Engineer	Customer.io	skipped_fit	65	unverified; older posting
+https://www.builtinsf.com/job/product-support-engineer-americas/9930588	2026-12-25	ashby_search	Product Support Engineer - Americas	Ashby	skipped_fit	67	unverified; $75K-$122K
+https://wellfound.com/jobs/3541196-product-support-specialist-americas	2026-12-25	wellfound_search	Product Support Specialist - Americas	Ashby	skipped_fit	60	unverified; $70K-$104K; may be closed
+https://job-boards.greenhouse.io/trufflesecurity/jobs/4499979005	2026-12-25	greenhouse_search	Technical Support Engineer	Truffle Security	skipped_fit	61	unverified; ~$102K-$120K (2024 figure)
+https://job-boards.greenhouse.io/semgrep/jobs/4964623007	2026-12-25	greenhouse_search	Senior Technical Support Engineer	Semgrep	skipped_fit	56	unverified; $133K-$167K; fixed 9-6 + weekend on-call; CA eligibility unclear
+https://job-boards.greenhouse.io/sourcegraph91/jobs/5823076004	2026-12-25	greenhouse_search	Support Engineer - US East [IC2]	Sourcegraph	skipped_fit	59	unverified; pay unknown; US East hours
+https://boards.greenhouse.io/sourcegraph91/jobs/5498640004	2026-12-25	greenhouse_search	Implementation Engineer [IC3]	Sourcegraph	skipped_fit	50	unverified
+https://job-boards.greenhouse.io/paperlessparts/jobs/4456854005	2026-12-25	greenhouse_search	Implementation Engineer	Paperless Parts	skipped_fit	45	unverified; location unknown
+https://boards.greenhouse.io/minio/jobs/4472016008	2026-12-25	greenhouse_search	Customer Engineer	MinIO	skipped_fit	40	unverified
+https://boards.greenhouse.io/logicgate/jobs/4283407005	2026-12-25	greenhouse_search	Solutions Engineer	LogicGate	skipped_fit	45	unverified
+https://jobs.lever.co/jobgether/766b511d-7b50-4da3-bc2b-e4c615a488a0	2026-12-25	lever_search	Senior Technical Support Specialist	Jobgether	skipped_fit	50	unverified; no details
+https://jobs.lever.co/jobgether/9297a189-183a-4bbc-8ed4-e1690657aa45	2026-12-25	lever_search	Technical Support Engineer 2	Jobgether	skipped_fit	50	unverified; no details
+https://jobs.lever.co/jobgether/8d3ba97a-dd3e-41cf-b584-24d2f142bffd	2026-12-25	lever_search	Enterprise Support Engineer	Jobgether	skipped_fit	50	unverified; no details
+https://jobs.lever.co/jobgether/8f28ff9e-d4e6-4f96-8415-4810d83c02e0	2026-12-25	lever_search	Senior Cloud Support Engineer	Jobgether	skipped_fit	50	unverified; US remote
+https://jobs.lever.co/jobgether/4dd718d4-a9af-4b7a-89e2-71ca745cfa1b	2026-12-25	lever_search	Customer Escalation Manager	Jobgether	skipped_fit	40	unverified; manager level
+https://www.getonbrd.com/jobs/technical-support/senior-technical-support-specialist-worksuite-inc-remote	2026-12-25	workable_search	Senior Technical Support Specialist	Worksuite	skipped_fit	55	unverified; pay unknown; worldwide remote
+https://jobs.workable.com/jobs/15e63140-4796-4421-9f56-a0ae472a4c22	2026-12-25	workable_search	Technical Support Specialist - (IT Support Specialist)	Pavago	skipped_fit	30	unverified; offshore staffing
+https://jobs.workable.com/jobs/4b6a3603-a459-48e7-afed-1167d56c6688	2026-12-25	workable_search	Technical Support Specialist	Pavago	skipped_fit	30	unverified; offshore staffing
+https://jobs.workable.com/jobs/443473eb-b217-46c5-a57e-97144fbbf0e7	2026-12-25	workable_search	Technical Support Specialist	Pavago	skipped_fit	30	unverified; offshore staffing
+https://jobs.workable.com/jobs/537832b9-4817-4d2b-a686-ae77335bb925	2026-12-25	workable_search	Technical Support Specialist	Pavago	skipped_fit	30	unverified; offshore staffing
+https://jobs.workable.com/jobs/2d15bb24-1bf4-450b-bf16-24eafc6b49f5	2026-12-25	workable_search	(Fluent English) Technical Support Consultant (Remotely)	SupportYourApp	skipped_fit	30	unverified; outsourced contract
+https://jobs.workable.com/jobs/3b729fb4-ef78-4647-8fc0-af99a9385951	2026-12-25	workable_search	(Fluent English) Technical Support Consultant (remote)	SupportYourApp	skipped_fit	30	unverified; outsourced contract
+https://jobs.workable.com/jobs/74f7c253-8657-4418-8f9d-69e8854dc381	2026-12-25	workable_search	(Fluent English) Technical Support Consultant (remote)	SupportYourApp	skipped_fit	30	unverified; outsourced contract
+https://remotive.com/remote/jobs/customer-service/senior-support-engineer-4904578	2026-12-25	greenhouse_search	Senior Support Engineer	Greenhouse	skipped_fit	45	unverified; Eastern time zone; CAD pay listed
+https://www.virtualvocations.com/job/escalations-engineer-3229143-i.html	2026-12-25	general	Escalations Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/escalation-engineer-3222563-i.html	2026-12-25	general	Escalation Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/escalations-engineer-3239333-i.html	2026-12-25	general	Escalations Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/escalations-engineer-3073329-i.html	2026-12-25	general	Escalations Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/support-escalations-engineer-3053667-i.html	2026-12-25	general	Support Escalations Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/escalation-engineer-3140210-i.html	2026-12-25	general	Escalation Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/technical-support-engineer-3102553-i.html	2026-12-25	general	Technical Support Engineer	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/technical-support-specialist-3124478-i.html	2026-12-25	general	Technical Support Specialist	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/technical-support-specialist-3093306-i.html	2026-12-25	general	Technical Support Specialist	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/senior-technical-support-specialist-3106715-i.html	2026-12-25	general	Senior Technical Support Specialist	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/l2-technical-support-specialist-3153662-i.html	2026-12-25	general	L2 Technical Support Specialist	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/technical-support-specialist-3006744-i.html	2026-12-25	general	Technical Support Specialist	(unknown, via VirtualVocations)	skipped_fit	40	unverified; paywalled, employer not shown
+https://www.virtualvocations.com/job/junior-technical-support-specialist-3168693-i.html	2026-12-25	general	Junior Technical Support Specialist	Engagement-CRM	skipped_title
