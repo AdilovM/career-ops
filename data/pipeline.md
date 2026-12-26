@@ -363,3 +363,5 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://www.builtinsf.com/job/product-support-engineer-americas/9930588 | Ashby | Product Support Engineer - Americas | $75K-$122K (some listings to $140K) | fit 81 | Escalation point between support specialists and product engineering, remote US/Canada; mirrors current escalation-engineer work | unverified (aggregator snippet only; confirm on jobs.ashbyhq.com/ashby), possible weekend rotation
+- [ ] https://www.tealhq.com/job/escalations-engineer_7ea1a7fe46058186813b8772c33760334cbe8 | ClickUp | Escalations Engineer | $90K-$115K | fit 80 | Exact title match, remote US on Pacific business hours, asks 4+ yrs senior support/escalations | unverified (aggregator snippet only; confirm on clickup.com/careers), one listing version also asks 2+ yrs customer-health experience
