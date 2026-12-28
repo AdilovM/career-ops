@@ -363,3 +363,4 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://www.builtinsf.com/job/product-support-engineer-americas/9930588 | Ashby | Product Support Engineer, Americas | $75K–$122K (one source says up to $140K) | fit 80 | API-integration and log/code-analysis escalation role between Support and Engineering at an enterprise SaaS company; remote Americas | unverified (posting page could not be opened; aggregator link; one aggregator shows it as no longer available)
