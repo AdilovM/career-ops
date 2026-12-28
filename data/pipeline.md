@@ -363,3 +363,4 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://wellfound.com/jobs/4792048-support-engineer | Sardine | Support Engineer | $127K-$160K + equity | fit 81 | Fintech risk/payments API support: SQL joins, REST APIs and Postman all match; asks 5+ yrs across support or software engineering | unverified (posting could not be opened; details from search snippets, posted ~Oct 1)

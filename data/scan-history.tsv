@@ -1,4 +1,4 @@
-url	first_seen	portal	title	company	status
+url	first_seen	portal	title	company	status	fit
 https://boards.greenhouse.io/datadog/jobs/7477573	2026-04-28	greenhouse	Technical Support Engineer 2	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/7114602	2026-04-28	greenhouse	Technical Support Engineer 1	Datadog	added
 https://boards.greenhouse.io/datadog/jobs/6882229	2026-04-28	greenhouse	Technical Support Engineer 1-2	Datadog	added
@@ -1336,3 +1336,83 @@ https://apply.workable.com/codeforce-362/j/5975A46E40/	2026-08-10	workable	Techn
 https://apply.workable.com/360dialog-gmbh/j/7CD0007C06/	2026-08-10	workable	Technical Support Specialist - EMEA	360dialog GmbH	skipped_dup
 https://apply.workable.com/pacific-health-group/j/E4348B5900	2026-08-10	workable	Level 2 IT Help Desk Technician	Pacific Health Group	skipped_dup
 https://apply.workable.com/orderdesk/j/683D77D121/	2026-08-10	workable	Technical Support Specialist - Order Desk	Order Desk	skipped_dup
+https://jobs.ashbyhq.com/ashby/a5ceacd5-1565-4711-8bbd-db943bee59aa	2026-12-28	ashby	Technical Support Engineer - EMEA	Ashby	skipped_location	
+https://jobs.ashbyhq.com/clipboard/64936960-e9e5-4294-b09b-194a562d09f0	2026-12-28	ashby	Technical Support Engineer	Clipboard	skipped_dup	
+https://jobs.ashbyhq.com/mimica/5350929b-eff7-4cd1-8747-2d1944574ba3	2026-12-28	ashby	Technical Support Specialist	Mimica	skipped_fit	60
+https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6	2026-12-28	ashby	Technical Support Engineer (APAC)	Lovable	skipped_location	
+https://jobs.ashbyhq.com/nooks/8625ce5c-b3ee-4cbf-ae38-a9def512114a	2026-12-28	ashby	Technical Support Engineer	Nooks	skipped_dup	
+https://jobs.ashbyhq.com/iterable/2f0b36a5-b3a6-42d2-a5b5-dc11d76fb0c7	2026-12-28	ashby	Senior Technical Support Specialist	Iterable	skipped_fit	65
+https://jobs.ashbyhq.com/slide/7d58286d-a3e4-455f-a45f-c4ee87ee7784	2026-12-28	ashby	Technical Support Engineer	Slide	skipped_fit	55
+https://jobs.ashbyhq.com/canvas-medical/4e43e06d-0c63-41da-8a17-9d4a14df78ce	2026-12-28	ashby	Technical Support Specialist	Canvas Medical	skipped_fit	66
+https://jobs.ashbyhq.com/ditto/f0ec0620-9d5e-4cfe-9d32-eb64325ee475	2026-12-28	ashby	Technical Support Engineer	Ditto	skipped_location	
+https://jobs.ashbyhq.com/composio/a536fbf3-29ea-4805-a134-733d8157a724	2026-12-28	ashby	Technical Support Engineer	Composio	skipped_fit	76
+https://jobs.ashbyhq.com/Voxel/5add9292-1fb1-42ec-b327-5373f63a26ea	2026-12-28	ashby	Tier 3 Support Engineer	Voxel	skipped_dup	
+https://jobs.ashbyhq.com/taaraconnect/96c69539-f4e5-4081-95e7-e0d8b430efe5	2026-12-28	ashby	Senior Technical Escalations Engineer	Taara	skipped_dup	
+https://jobs.ashbyhq.com/clickup/7dd8ee42-c5cb-4569-8f91-f488cf9d404c	2026-12-28	ashby	Escalations Engineer	ClickUp	skipped_fit	74
+https://jobs.ashbyhq.com/apex-technology-inc/2a4b18df-25b1-4aba-8b33-af85656c4c65	2026-12-28	ashby	IT Support Analyst	Apex Technology, Inc.	skipped_location	
+https://jobs.ashbyhq.com/rockbot/cb74134a-b3c3-4394-b8b1-220f44c219b3	2026-12-28	ashby	Technical Customer Support Specialist (Tier 2)	Rockbot	skipped_fit	55
+https://jobs.ashbyhq.com/runway-ml/9f6d216d-2f54-4970-84d7-43ab0a2b4852	2026-12-28	ashby	Support Specialist, US Tier 2	Runway	skipped_fit	55
+https://jobs.ashbyhq.com/semperis/09e323a0-afc7-48b2-b095-f025032e2d1b	2026-12-28	ashby	Software Engineer, Escalation	Semperis	skipped_dup	
+https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca	2026-12-28	ashby	Technical Support Engineer - Mobile	Iterable	skipped_fit	0
+https://job-boards.greenhouse.io/rapidfortinc/jobs/4239573009	2026-12-28	greenhouse	Senior Technical Support Engineer	RapidFort	skipped_dup	
+https://job-boards.greenhouse.io/bpcs/jobs/7838952	2026-12-28	greenhouse	Support Engineer - Escalation Management	Blueprint Technologies	skipped_dup	
+https://job-boards.greenhouse.io/nametag/jobs/4053349009	2026-12-28	greenhouse	Technical Customer Engineer (Technical Support & Escalation Engineering)	Nametag	skipped_dup	
+https://boards.greenhouse.io/narvar/jobs/3531626	2026-12-28	greenhouse	Technical Support Engineer (Remote) - Canada/US	Narvar	skipped_fit	60
+https://boards.greenhouse.io/degreed/jobs/5076309004	2026-12-28	greenhouse	Technical Support Engineer - US Remote	Degreed	skipped_closed	
+https://job-boards.greenhouse.io/eve/jobs/4207414009	2026-12-28	greenhouse	Senior Manager, Technical Support Engineering	Eve	skipped_fit	45
+https://job-boards.greenhouse.io/purestorage/jobs/8119733	2026-12-28	greenhouse	Escalation Engineer	Everpure	skipped_fit	40
+https://boards.greenhouse.io/gremlin/jobs/6771535002	2026-12-28	greenhouse	Technical Support Engineer (remote, based in the US)	Gremlin	skipped_fit	50
+https://job-boards.greenhouse.io/keepersecurity/jobs/4509283009	2026-12-28	greenhouse	Senior Technical Support Engineer, Enterprise Platform	Keeper Security	skipped_fit	69
+https://job-boards.greenhouse.io/legion/jobs/7772246003	2026-12-28	greenhouse	Technical Support Engineer	Legion	skipped_dup	
+https://job-boards.greenhouse.io/harborglobal/jobs/5216665007	2026-12-28	greenhouse	Consultant, Implementation Engineer	Harbor	skipped_fit	50
+https://boards.greenhouse.io/bitwarden/jobs/7867093003	2026-12-28	greenhouse	Implementation Engineer, Customer Support (APAC)	Bitwarden	skipped_location	
+https://job-boards.greenhouse.io/warp/jobs/5832041004	2026-12-28	greenhouse	Implementation Engineer	Warp	skipped_dup	
+https://job-boards.greenhouse.io/harborglobal/jobs/4980637007	2026-12-28	greenhouse	Implementation Engineer - Intapp	Harbor	skipped_dup	
+https://boards.greenhouse.io/airtable/jobs/5663721002	2026-12-28	greenhouse	Integration Engineer	Airtable	skipped_fit	55
+https://boards.greenhouse.io/telnyx54/jobs/4414266003	2026-12-28	greenhouse	Python Automation/Integration Engineer - Remote	Telnyx	skipped_fit	55
+https://job-boards.greenhouse.io/recidiviz/jobs/4677327006	2026-12-28	greenhouse	Implementation Engineer	Recidiviz	skipped_dup	
+https://job-boards.greenhouse.io/smarterdxprivate/jobs/5146499007	2026-12-28	greenhouse	Senior Integration Engineer (Client-Facing)	SmarterDx	skipped_fit	0
+https://boards.greenhouse.io/impact/jobs/5885442002	2026-12-28	greenhouse	Implementation Engineer	Impact	skipped_fit	55
+https://job-boards.greenhouse.io/gomotive/jobs/8464938002	2026-12-28	greenhouse	Integration Engineer (Implementations)	Motive	skipped_location	
+https://jobs.lever.co/magnetforensics/1aeef597-5f34-4cfa-b913-dd1c302eb9da	2026-12-28	lever	Technical Support Engineer	Magnet Forensics	skipped_location	
+https://jobs.lever.co/jobgether/1a5925d7-5b4f-4a9d-a130-5a42cc170158	2026-12-28	lever	Support Technician V	Jobgether	skipped_title	
+https://jobs.lever.co/firstup/885a041b-6ce0-446c-bf5f-6d136bd54be5	2026-12-28	lever	Technical Support Engineer	Firstup	skipped_fit	69
+https://jobs.lever.co/onboarded/30b996df-0d11-479d-b2a1-d64a9213131f	2026-12-28	lever	Support Engineer	Onboarded	skipped_fit	72
+https://jobs.lever.co/jobgether/93dee522-fde2-4c83-9fab-052afd654233	2026-12-28	lever	Technical Support Engineer	Jobgether	skipped_location	
+https://jobs.lever.co/jobgether/0a96a0dd-8e1e-4403-bfe5-72c97096b057	2026-12-28	lever	Technical Support Engineer	Jobgether	skipped_location	
+https://jobs.lever.co/jobgether/b87f36a5-6f91-44c6-bcce-112cbe35fd02	2026-12-28	lever	Technical Support Engineer	Jobgether	skipped_location	
+https://jobs.lever.co/sysdig/f8ad7551-a960-4729-992c-b8717211a726	2026-12-28	lever	Staff Customer Reliability Engineer	Sysdig	skipped_title	
+https://jobs.lever.co/everbridge/609e4881-475a-42bd-be9b-32b7ac573dfd	2026-12-28	lever	Technical Support Engineer	Everbridge	skipped_location	
+https://jobs.lever.co/trueml/0050bdb6-9a6a-426c-b5e1-84901a9d2488	2026-12-28	lever	Technical Support Engineer II	TrueML	skipped_location	
+https://wellfound.com/jobs/3264511-technical-support-engineer-americas-emea-remote	2026-12-28	wellfound	Technical Support Engineer (Americas/EMEA - Remote)	Hospitable.com	skipped_fit	60
+https://wellfound.com/jobs/4617931-technical-support-engineer-us-remote	2026-12-28	wellfound	Technical Support Engineer (US - Remote)	SpotMe	skipped_fit	60
+https://wellfound.com/jobs/4797218-technical-support-engineer	2026-12-28	wellfound	Technical Support Engineer	Tango	skipped_fit	71
+https://wellfound.com/jobs/4628805-technical-support-engineer	2026-12-28	wellfound	Technical Support Engineer	Zenskar	skipped_location	
+https://wellfound.com/company/swym/jobs/439105-technical-support-engineer-saas	2026-12-28	wellfound	Technical Support Engineer (SaaS)	Swym	skipped_dup	
+https://wellfound.com/jobs/4792048-support-engineer	2026-12-28	wellfound	Support Engineer	Sardine	added	81
+https://apply.workable.com/hireframe/j/44E2904D52	2026-12-28	workable	Technical Support Specialist	Hireframe	skipped_fit	50
+https://apply.workable.com/propeller/j/3375A83E07	2026-12-28	workable	Tech Support Specialist	Propeller	skipped_location	
+https://apply.workable.com/nogigiddy/j/B787380689/	2026-12-28	workable	Remote Technical Support Specialist - Entry Level, No Degree Required	NoGigiddy	skipped_dup	
+https://apply.workable.com/nogigiddy/j/F4D6386D91/	2026-12-28	workable	Technical Support Specialist (Remote) - Entry Level, No Degree Required, 15 - 18	NoGigiddy	skipped_dup	
+https://apply.workable.com/crossbordertalents/j/7FC049CF83/	2026-12-28	workable	AI Technical Support Specialist	Cross Border Talents	skipped_location	
+https://apply.workable.com/trinetix/j/F0362DAAD6	2026-12-28	workable	Technical Support Specialist (L2)	Trinetix	skipped_location	
+https://apply.workable.com/pavago/j/E96094C807	2026-12-28	workable	Technical Support Specialist	Pavago	skipped_dup	
+https://apply.workable.com/laravel/j/AF8A58873E	2026-12-28	workable	Technical Support Engineer (APAC)	Laravel	skipped_location	
+https://apply.workable.com/pavago/j/DE4ACB0E35/	2026-12-28	workable	Technical Support Specialist	Pavago	skipped_dup	
+https://apply.workable.com/mindex/j/CE7AFF2FDE	2026-12-28	workable	Product Support Specialist - Remote	Mindex	skipped_fit	77
+https://www.hcltech.com/careers/guatemala/job-openings/remote-escalations-support-engineer-1	2026-12-28	websearch	Remote Escalations Support Engineer	HCLTech	skipped_location	
+https://www.getonbrd.com/empleos/technical-support/senior-technical-support-specialist-worksuite-inc-remote	2026-12-28	websearch	Senior Technical Support Specialist	Worksuite Inc	skipped_location	
+https://www.virtualvocations.com/job/support-escalations-engineer-3053667-i.html	2026-12-28	websearch	Support Escalations Engineer	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/escalations-engineer-3239333-i.html	2026-12-28	websearch	Escalations Engineer	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/escalation-engineer-3140210-i.html	2026-12-28	websearch	Escalation Engineer	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/technical-support-engineer-3102553-i.html	2026-12-28	websearch	Technical Support Engineer	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/junior-technical-support-specialist-3168693-i.html	2026-12-28	websearch	Junior Technical Support Specialist	VirtualVocations (unnamed)	skipped_title	
+https://www.virtualvocations.com/job/technical-support-specialist-3124478-i.html	2026-12-28	websearch	Technical Support Specialist	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/technical-support-specialist-3093306-i.html	2026-12-28	websearch	Technical Support Specialist	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/senior-technical-support-specialist-3106715-i.html	2026-12-28	websearch	Senior Technical Support Specialist	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/l2-technical-support-specialist-3153662-i.html	2026-12-28	websearch	L2 Technical Support Specialist	VirtualVocations (unnamed)	skipped_fit	
+https://www.virtualvocations.com/job/technical-support-specialist-3006744-i.html	2026-12-28	websearch	Technical Support Specialist	VirtualVocations (unnamed)	skipped_fit	
+https://jobs.workable.com/jobs/4b6a3603-a459-48e7-afed-1167d56c6688.md	2026-12-28	websearch	Technical Support Specialist	Workable (unnamed)	skipped_fit	
+https://jobs.workable.com/jobs/443473eb-b217-46c5-a57e-97144fbbf0e7.md	2026-12-28	websearch	Technical Support Specialist	Workable (unnamed)	skipped_fit	
+https://jobs.workable.com/jobs/537832b9-4817-4d2b-a686-ae77335bb925.md	2026-12-28	websearch	Technical Support Specialist	Workable (unnamed)	skipped_fit	
+https://jobs.workable.com/jobs/15e63140-4796-4421-9f56-a0ae472a4c22.md	2026-12-28	websearch	Technical Support Specialist - (IT Support Specialist)	Workable (unnamed)	skipped_fit	
