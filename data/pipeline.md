@@ -363,3 +363,6 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://careers.georgian.io/companies/clickup/jobs/71543298-escalations-engineer | ClickUp | Escalations Engineer | $90K-$115K | fit 81 | Asks 4+ yrs senior support/escalations, remote US on Pacific business hours | unverified (aggregator copy, page not opened)
+- [ ] https://job-boards.greenhouse.io/customerio/jobs/7652468 | Customer.io | Technical Support Engineer (Americas Remote) | from $70K | fit 80 | API-heavy SaaS support, mid level, experience well above the bar | unverified; live-channel support hours unknown
+- [ ] https://www.builtinsf.com/job/product-support-engineer-americas/9930588 | Ashby | Product Support Engineer - Americas | $75K-$122K | fit 80 | Escalation point between support and product engineering, owns integrations | unverified; one mirror shows it closed; process may include a take-home
