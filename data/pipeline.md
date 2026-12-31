@@ -363,3 +363,4 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://www.tealhq.com/job/escalations-engineer_7ea1a7fe46058186813b8772c33760334cbe8 | ClickUp | Escalations Engineer | $90K-$115K + equity | fit 81 | Exact title match: asks 4+ yrs senior support/escalations, remote US on Pacific business hours | unverified (posting could not be opened; scored from search snippets; aggregator link)
