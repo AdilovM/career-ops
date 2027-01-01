@@ -363,3 +363,4 @@
 - [ ] https://jobs.lever.co/bounteous/f7c33457-9b12-47c2-aac4-091917aa9746 | Bounteous | Application Support Engineer
 - [ ] https://job-boards.greenhouse.io/dexory/jobs/4799366101 | Dexory | Remote Support Engineer (Night Shift)
 - [ ] https://job-boards.greenhouse.io/samsara/jobs/8060689 | Samsara | Product Support Engineer (Remote - Canada)
+- [ ] https://job-boards.greenhouse.io/semgrep/jobs/4964623007 | Semgrep | Senior Technical Support Engineer | pay unknown | fit 82 | Remote USA; asks 2+ yrs technical support or former software engineer - both match | unverified (posting could not be opened; scored from search snippet)
